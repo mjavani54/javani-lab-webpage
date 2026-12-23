@@ -23,72 +23,83 @@ description: "Javani Research Lab studies nanophotonics, AI for scientific disco
 <div class="intro-strip"><div class="container intro-inner"><span class="strip-label">Curiosity with a computational edge</span><p><strong>Led by Mohammad H. Javani, Ph.D.</strong>Assistant Professor of Cyber-Physical Systems</p><p><strong>Based in Atlanta, Georgia</strong>Clark Atlanta University</p></div></div>
 <section class="section" aria-labelledby="frontiers-title">
   <div class="container">
-    <div class="section-head"><div><div class="kicker">Research directions</div><h2 class="section-title" id="frontiers-title">A connected research program.</h2></div><p class="section-lead">Across each field, the goal is the same: find compact, interpretable models and test them against meaningful physical or security benchmarks.</p></div>
+    <div class="section-head"><div><div class="kicker">Research directions</div><h2 class="section-title" id="frontiers-title">A connected research program.</h2></div><p class="section-lead">We use optical simulations, machine learning and quantum processors to test how well computational models describe physical systems. <a class="text-link" href="#projects">Browse projects and code</a></p></div>
     <div class="research-grid">
       <a class="research-card" href="{{ '/research/' | relative_url }}#nanophotonics"><span class="num">01 / LIGHT</span><h3>AI for nanophotonics</h3><p>Inverse design, model compression, and interpretable learning for multilayers, metasurfaces, and gratings.</p><span class="card-link">Explore this direction</span></a>
-      <a class="research-card" href="{{ '/research/' | relative_url }}#quantum"><span class="num">02 / QUANTUM</span><h3>Quantum computing for physical systems</h3><p>Resource-aware quantum algorithms and careful validation for molecular and physical models.</p><span class="card-link">Explore this direction</span></a>
-      <a class="research-card" href="{{ '/research/' | relative_url }}#discovery"><span class="num">03 / DISCOVERY</span><h3>AI for scientific discovery</h3><p>Methods that reveal transferable structure, lower-dimensional representations, and useful design principles.</p><span class="card-link">Explore this direction</span></a>
-      <a class="research-card" href="{{ '/research/' | relative_url }}#security"><span class="num">04 / TRUST</span><h3>Quantum &amp; cyber security</h3><p>Auditable quantum cryptography and adaptive defense ideas for cyber-physical systems.</p><span class="card-link">Explore this direction</span></a>
+      <a class="research-card" href="{{ '/research/' | relative_url }}#quantum"><span class="num">02 / QUANTUM</span><h3>Quantum computing for physical systems</h3><p>Molecular simulation, surface-code error correction, quantum memory and measurements of light.</p><span class="card-link">Explore this direction</span></a>
+      <a class="research-card" href="{{ '/research/' | relative_url }}#discovery"><span class="num">03 / DISCOVERY</span><h3>AI for scientific discovery</h3><p>Tests of quantum and classical learning methods on independently generated optical spectra.</p><span class="card-link">Explore this direction</span></a>
+      <a class="research-card" href="{{ '/research/' | relative_url }}#security"><span class="num">04 / TRUST</span><h3>Quantum cryptography and security</h3><p>How optical hardware and physical assumptions shape the design of secure communication systems.</p><span class="card-link">Explore this direction</span></a>
     </div>
   </div>
 </section>
 <section class="feature" aria-labelledby="feature-title">
   <div class="container feature-grid"><div class="feature-heading"><div class="kicker">Featured publication</div><h2 id="feature-title">Less computation.<br>More insight.</h2><p>Published work on pruning shows how to reduce the computational burden in nanophotonic optimization while retaining useful design performance.</p><a class="text-link" href="{{ '/publications/' | relative_url }}">View selected publications</a></div><article class="paper-card"><div class="paper-meta">IEEE Photonics Technology Letters · 2024</div><h3>Reducing Computation Complexity in Optimization of Nanophotonic Structures Using Pruning</h3><p>A compact example of the lab’s larger question: how much complexity does a useful scientific model actually need?</p><a class="text-link" href="https://doi.org/10.1109/LPT.2023.3342631" target="_blank" rel="noopener noreferrer">Read the paper<span class="sr-only"> (opens in new tab)</span></a><div class="citation">M. H. Javani and collaborators · DOI: 10.1109/LPT.2023.3342631</div></article></div>
 </section>
-<section class="recent-manuscripts" aria-labelledby="recent-manuscripts-title">
+<section class="recent-manuscripts" id="projects" aria-labelledby="recent-manuscripts-title">
   <div class="container">
     <div class="section-head">
       <div>
-        <div class="kicker">Current research</div>
-        <h2 class="section-title" id="recent-manuscripts-title">Recent manuscripts.</h2>
+        <div class="kicker">Open research</div>
+        <h2 class="section-title" id="recent-manuscripts-title">Projects and code.</h2>
       </div>
-      <p class="section-lead">Six current studies across nanophotonics and quantum science. Journal labels describe the intended venue or submission status of each manuscript.</p>
+      <p class="section-lead">Explore the code and data behind our studies of light, learning and quantum systems. Each project links to its own GitHub repository or archived release.</p>
     </div>
     <div class="recent-manuscripts-grid">
-      <article class="manuscript-card">
+      <article id="compressibility" class="manuscript-card">
+        <div class="manuscript-area">Nanophotonics · Training data</div>
+        <h3>Response Compressibility and Accuracy-Dependent Learning Requirements for Multilayer Optical Surrogates</h3>
+        <p>How many examples does a neural network need to predict an optical spectrum? We compare seven silica–titania multilayer designs at several accuracy targets.</p>
+        <a class="text-link" href="https://github.com/mjavani54/multilayer-response-compressibility-resources" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Response Compressibility and Accuracy-Dependent Learning Requirements for Multilayer Optical Surrogates (opens in a new tab)</span></a>
+      </article>
+      <article id="spectral-complexity" class="manuscript-card">
+        <div class="manuscript-area">Nanophotonics · Spectral geometry</div>
+        <h3>Global spectral manifold complexity tracks neural-surrogate learning difficulty across nanophotonic datasets</h3>
+        <p>Across nine datasets, the number of principal components needed to capture spectral variation tracked how hard it was to train a neural network.</p>
+        <a class="text-link" href="https://github.com/mjavani54/global-spectral-manifold-complexity" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Global spectral manifold complexity tracks neural-surrogate learning difficulty across nanophotonic datasets (opens in a new tab)</span></a>
+      </article>
+      <article id="optical-validation" class="manuscript-card">
+        <div class="manuscript-area">Optical modeling · Validation</div>
+        <h3>Accurate neural surrogates can learn incorrect multilayer optics: error decomposition and sensitivity recovery</h3>
+        <p>A network can match its training data closely even when the simulator gets the physics wrong. We measure how much error comes from each source.</p>
+        <a class="text-link" href="https://github.com/mjavani54/physics-validated-tmm" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Accurate neural surrogates can learn incorrect multilayer optics: error decomposition and sensitivity recovery (opens in a new tab)</span></a>
+      </article>
+      <article id="quantum-kernels" class="manuscript-card">
+        <div class="manuscript-area">Quantum learning · Replication</div>
+        <h3>When Quantum Kernels Do Not Help: Independent Replication and Classical Equivalence in Nanophotonic Spectral-State Decoding</h3>
+        <p>An apparent gain in classifying optical spectra disappeared on 50,000 independently generated spectra. A classical formula reproduced the selected quantum kernel.</p>
+        <a class="text-link" href="https://github.com/mjavani54/nanophotonic-quantum-kernel-replication" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: When Quantum Kernels Do Not Help: Independent Replication and Classical Equivalence in Nanophotonic Spectral-State Decoding (opens in a new tab)</span></a>
+      </article>
+      <article id="photon-cutoff" class="manuscript-card">
         <div class="manuscript-area">Quantum optics · Measurement</div>
         <h3>Photon cutoff selection and measurement planning for quantum cavity correlations</h3>
-        <p>Tests a photon-cutoff rule for cavity-correlation calculations and connects model truncation to finite-sample measurement planning.</p>
-        <div class="manuscript-journal"><span>Potential journal</span><strong>Journal of Physics B: Atomic, Molecular and Optical Physics</strong></div>
+        <p>We test how many photon states a cavity simulation needs and compare the measurements required to estimate a correlation or decide whether it falls below one.</p>
+        <a class="text-link" href="https://github.com/mjavani54/photon-blockade-cutoff" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Photon cutoff selection and measurement planning for quantum cavity correlations (opens in a new tab)</span></a>
       </article>
-      <article class="manuscript-card">
-        <div class="manuscript-area">Quantum computing · Error correction</div>
+      <article id="molecular-screening" class="manuscript-card">
+        <div class="manuscript-area">Quantum chemistry · Simulation</div>
+        <h3>When excitation screening misses useful singles: a study of factorized unitary coupled cluster in LiH, H₄ and BeH₂</h3>
+        <p>We study when screening removes single excitations that become useful in combination with other operators in a molecular calculation.</p>
+        <a class="text-link" href="https://github.com/mjavani54/LiH-reduced-ucc-reproducibility" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: When excitation screening misses useful singles: a study of factorized unitary coupled cluster in LiH, H₄ and BeH₂ (opens in a new tab)</span></a>
+      </article>
+      <article id="burst-alerts" class="manuscript-card">
+        <div class="manuscript-area">Quantum error correction · Decoding</div>
         <h3>Selective Waiting for Delayed Burst Alerts in Surface-Code Quantum Error Correction</h3>
-        <p>Studies when a surface-code decoder should wait briefly for a delayed burst alert and measures the effect on logical failures in circuit-level simulations.</p>
-        <div class="manuscript-journal"><span>Potential journal</span><strong>Physical Review A</strong></div>
+        <p>A surface-code decoder can wait three extra rounds for delayed alerts. Simulations show when that extra information helps and when it makes little difference.</p>
+        <a class="text-link" href="https://github.com/mjavani54/surface-code-burst-alert-reproducibility" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Selective Waiting for Delayed Burst Alerts in Surface-Code Quantum Error Correction (opens in a new tab)</span></a>
       </article>
-      <article class="manuscript-card">
-        <div class="manuscript-area">Nanophotonics · Machine learning</div>
-        <h3>Response Compressibility and Accuracy-Dependent Learning Requirements for Multilayer Optical Surrogates</h3>
-        <p>Measures how spectral compressibility, training-set size, and accuracy targets affect neural surrogates across multilayer design classes.</p>
-        <div class="manuscript-journal"><span>Potential journal</span><strong>Journal of Modern Optics</strong></div>
+      <article id="quantum-memory" class="manuscript-card">
+        <div class="manuscript-area">Quantum hardware · Memory</div>
+        <h3>Calibrating a fresh-output witness of quantum memory against local bypass</h3>
+        <p>In a four-qubit experiment on IBM’s Marrakesh processor, we tested whether a local path around the memory could explain the retrieved signal.</p>
+        <a class="text-link" href="https://github.com/mjavani54/marrakesh-quantum-memory-reproducibility" style="margin-top:auto;align-self:flex-start" target="_blank" rel="noopener noreferrer">View on GitHub<span class="sr-only">: Calibrating a fresh-output witness of quantum memory against local bypass (opens in a new tab)</span></a>
       </article>
-      <article class="manuscript-card">
-        <div class="manuscript-area">Nanophotonics · Spectral learning</div>
-        <h3>Global spectral manifold complexity tracks neural-surrogate learning difficulty across nanophotonic datasets</h3>
-        <p>Compares spectral descriptors with neural-network learning difficulty across multilayer, metasurface, and grating datasets.</p>
-        <div class="manuscript-journal"><span>Potential journal</span><strong>Journal of Optics</strong></div>
+      <article id="earlier-multilayer-study" class="manuscript-more">
+        <div class="kicker on-dark">Earlier study · Multilayer optics</div>
+        <h3>Response Complexity Tracks Learning Resources in Multilayer Nanophotonic Surrogate Models</h3>
+        <p>This earlier study compared spectral complexity with training data and network size using a different optical model. The archived release preserves its original calculations.</p>
+        <a class="text-link" href="https://github.com/mjavani54/nanophotonic-response-manifold-learning-resources/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">GitHub archive · v1.1.0<span class="sr-only">: Response Complexity Tracks Learning Resources in Multilayer Nanophotonic Surrogate Models (opens in a new tab)</span></a>
       </article>
-      <article class="manuscript-card">
-        <div class="manuscript-area">Optical physics · Model validation</div>
-        <h3>Accurate neural surrogates can learn incorrect multilayer optics: error decomposition and sensitivity recovery</h3>
-        <p>Separates errors in simulated optical labels from errors in the neural surrogate, then tests recovery of multilayer sensitivity with corrected labels.</p>
-        <div class="manuscript-journal"><span>Potential journal</span><strong>Journal of Optics</strong></div>
-      </article>
-      <article class="manuscript-card">
-        <div class="manuscript-area">Quantum chemistry · Molecular simulation</div>
-        <h3>Symmetry-aware selection and transfer of factorized UCC operators in LiH and linear H₄</h3>
-        <p>Tests compact unitary coupled-cluster operator sets across LiH geometries and orbital spaces, with spin-symmetry checks and a transfer boundary in linear H₄.</p>
-        <div class="manuscript-journal"><span>Submitted to</span><strong>Electronic Structure</strong></div>
-      </article>
-      <div class="manuscript-more">
-        <div class="kicker on-dark">Published record</div>
-        <h3>Explore the work in print.</h3>
-        <p>Find peer-reviewed publications and publicly posted preprints in the selected papers collection.</p>
-        <a class="text-link" href="{{ '/publications/' | relative_url }}">View selected publications</a>
-      </div>
     </div>
-    <p class="manuscript-note">Potential venues may change; the LiH paper is the only manuscript above labeled as submitted.</p>
   </div>
 </section>
 <section class="process" aria-labelledby="process-title"><div class="container"><div class="process-head"><div><div class="kicker on-dark">How we work</div><h2 class="section-title" id="process-title">From physical question<br>to defensible result.</h2></div><p class="section-lead">The most useful result is one that survives a stronger baseline, a change in assumptions, and an independent check.</p></div><div class="process-list"><div class="process-step"><span>01</span><h3>Model the system</h3><p>Start with the physics and a clear computational task.</p></div><div class="process-step"><span>02</span><h3>Generate evidence</h3><p>Build simulation data and exact or classical references where possible.</p></div><div class="process-step"><span>03</span><h3>Reduce complexity</h3><p>Search for efficient representations and algorithms.</p></div><div class="process-step"><span>04</span><h3>Audit the claim</h3><p>Check accuracy, resources, robustness, and reproducibility.</p></div></div></div></section>
