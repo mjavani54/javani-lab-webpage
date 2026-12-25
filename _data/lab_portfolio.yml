@@ -1,0 +1,266 @@
+# The homepage and Research page share these entries. Keep project IDs stable for existing links.
+areas:
+- id: nanophotonics
+  name: Nanophotonics
+  title: Light in layered materials
+  intro: We study how thin films, gratings and metasurfaces shape light, and how much of that response
+    a neural network can learn.
+- id: quantum
+  name: Quantum systems
+  title: Quantum computation and measurement
+  intro: We test what a quantum device remembers, which electron motions a calculation needs, and
+    when additional measurements change a decision.
+- id: discovery
+  name: Scientific AI
+  title: Quantum and classical learning
+  intro: A fair test of a new learning method needs independent data and a strong classical comparison.
+    Optical spectra give us a controlled way to do both.
+- id: security
+  name: Security
+  title: Optical hardware and secure communication
+  intro: >-
+    An optical phase modulator takes time to respond. We study how that response can connect successive
+    light pulses and which measurements can distinguish competing models of a device.
+projects:
+- id: optical-validation
+  area: nanophotonics
+  topic: Optical modeling
+  featured: true
+  question: Can a neural network learn the wrong physics?
+  title: 'Accurate neural surrogates can learn incorrect multilayer optics: error decomposition
+    and sensitivity recovery'
+  summary: >-
+    A neural network can reproduce a simulation almost perfectly and still get the physics wrong.
+    We trained networks on two versions of a calculation for light passing through thin films.
+    When we checked predictions against the corrected optical model, the networks trained on corrected
+    data had smaller errors in all 35 paired tests.
+  context: >-
+    We checked the transfer-matrix calculation against an independent optical calculation, then
+    separated the error in the training data from the error introduced by the network. This comparison
+    tests the model numerically. It does not substitute for measurements on fabricated films.
+  caption: >-
+    Root mean square error in power transmission, averaged over five training runs at each layer
+    count. Both curves use the same corrected transfer-matrix calculation as the reference.
+  alt: Mean root mean square error in power transmission across five seeds. Corrected labels reduced
+    error at all seven layer counts.
+  github: https://github.com/mjavani54/physics-validated-tmm
+  sources:
+  - label: Paired results
+    url: https://github.com/mjavani54/physics-validated-tmm/blob/main/results/surrogate_study/paired_seed_comparisons.csv
+- id: quantum-memory
+  area: quantum
+  topic: Quantum memory
+  featured: true
+  question: Did the signal pass through the quantum memory?
+  title: Calibrating a fresh-output witness of quantum memory against local bypass
+  summary: >-
+    A signal can reach a detector by a path that bypasses the memory. On IBM’s Marrakesh processor,
+    we calibrated that alternative path, held a quantum state for one microsecond and read it into
+    a fresh qubit. In the confirmation run, 2,250 of 3,000 tests passed, above the cutoff of 2,062
+    for the calibrated bypass model.
+  context: >-
+    The four-qubit experiment used a separate bypass calibration and a parity measurement. We also
+    changed the phase of the memory qubit and checked how the output responded. The result applies
+    to this particular bypass model and its calibration assumptions.
+  caption: >-
+    The turquoise bars count parity tests passed in each run. Gold lines mark the cutoff set by
+    the calibrated model. The bar lengths show pass counts, not memory fidelity.
+  alt: Out of 3,000 trials the pilot recorded 2,264 passes with a cutoff of 2,038. Confirmation
+    recorded 2,250 passes with a cutoff of 2,062.
+  github: https://github.com/mjavani54/marrakesh-quantum-memory-reproducibility
+  sources:
+  - label: Hardware results
+    url: https://github.com/mjavani54/marrakesh-quantum-memory-reproducibility/blob/main/results/Marrakesh_Hardware_Data.csv
+- id: molecular-screening
+  area: quantum
+  topic: Quantum chemistry
+  featured: true
+  question: Which electron excitations are worth keeping?
+  title: 'When excitation screening misses useful singles: a study of factorized unitary coupled
+    cluster in LiH, H₄ and BeH₂'
+  summary: >-
+    An excitation that looks unimportant on its own can matter in combination with others. In lithium
+    hydride, removing single excitations made the energy error grow as the bond stretched. We also
+    studied linear H₄ and BeH₂ to see how the choice and order of excitations affect a molecular
+    calculation.
+  context: >-
+    We compared ways to select factors in a unitary coupled-cluster calculation. The supporting
+    code replays 4,170 energies from stored Hamiltonians, operators and rotation angles. That check
+    tests the recorded solutions without repeating the full optimization.
+  caption: >-
+    Absolute error in millihartree (mHa) at seven Li–H distances. The orange curve shows the effect
+    of setting the single-excitation angles to zero in the 47-factor calculation. The intact result
+    stays near zero on this scale.
+  alt: >-
+    Absolute energy error in millihartree. With singles zeroed, error rises from 0.408 to 4.635
+    mHa. The original calculation stays close to zero across all seven geometries.
+  github: https://github.com/mjavani54/LiH-reduced-ucc-reproducibility
+  sources:
+  - label: LiH energy errors
+    url: https://github.com/mjavani54/LiH-reduced-ucc-reproducibility/blob/main/Stage5C_figures/direct.csv
+- id: burst-alerts
+  area: quantum
+  topic: Quantum error correction
+  featured: true
+  question: When is it worth waiting for an error alert?
+  title: Selective Waiting for Delayed Burst Alerts in Surface-Code Quantum Error Correction
+  summary: >-
+    A surface-code decoder sometimes receives a warning after a burst of errors. We gave two decoders
+    the same extra three rounds of observations, but only one could use the late warning. At code
+    distance nine, the warning reduced logical failures for global bursts in two simulation runs.
+    The benefit was much smaller for localized bursts.
+  context: >-
+    We held the waiting time and the error-syndrome record fixed to isolate the value of the alert
+    itself. In 84-round memory simulations with a burst probability of 0.1% per trial, the global
+    estimates were 0.896 and 0.865 fewer logical failures per million trials.
+  caption: >-
+    Each point estimates the change in logical failures per million trials under variable delays.
+    Positive values favor admitting the late alert. Lines show paired 95% intervals for the initial
+    simulation and its independent replication.
+  alt: >-
+    Population estimates with paired 95% intervals. Global bursts: 0.896 and 0.865 fewer failures
+    per million. Local bursts: −0.009 and 0.019. The assumed burst probability was 0.1%.
+  github: https://github.com/mjavani54/surface-code-burst-alert-reproducibility
+  sources:
+  - label: Initial results
+    url: https://github.com/mjavani54/surface-code-burst-alert-reproducibility/blob/main/experiments/distance9/results/summary.csv
+  - label: Replication
+    url: https://github.com/mjavani54/surface-code-burst-alert-reproducibility/blob/main/experiments/distance9/replication/summary.csv
+  preprint: https://doi.org/10.21203/rs.3.rs-12033703/v1
+- id: compressibility
+  area: nanophotonics
+  topic: Training data
+  featured: false
+  question: How many spectra does a neural network need?
+  title: Response Compressibility and Accuracy-Dependent Learning Requirements for Multilayer Optical
+    Surrogates
+  summary: >-
+    The answer depends on how accurate the prediction has to be. For a 20-layer optical design,
+    the first training set we tested that reached an average test R² of 0.99 contained 30,000 examples.
+    Raising the target to 0.999 moved that first successful point to 75,000 examples.
+  context: >-
+    We studied seven classes of silica and titania multilayers. The target is the magnitude of
+    the transmitted field in an idealized optical model. These thresholds apply to the architectures,
+    frequency window and training sizes we tested. They are not universal sample requirements.
+  caption: >-
+    Each point shows one minus mean test R² on a logarithmic scale. Lower values indicate smaller
+    prediction errors. The dashed lines mark the two accuracy targets in the extended 20-layer
+    experiment.
+  alt: One minus mean test R² on a logarithmic scale. The first tested training sizes to reach
+    R² of 0.99 and 0.999 were 30,000 and 75,000.
+  github: https://github.com/mjavani54/multilayer-response-compressibility-resources
+  sources:
+  - label: Learning curve
+    url: https://github.com/mjavani54/multilayer-response-compressibility-resources/blob/main/records/extended_20/learning_curve_summary.csv
+- id: photon-cutoff
+  area: quantum
+  topic: Quantum optics
+  featured: false
+  question: How many photon states should a simulation keep?
+  title: Photon cutoff selection and measurement planning for quantum cavity correlations
+  summary: >-
+    A cavity can hold more photons than a computer can explicitly track. A cutoff rule we calibrated
+    on one emitter met its error budget in 238 of 240 two-emitter cases. We used the two misses
+    to revise the rule, then tested it on 192 new cases. All 192 met the budget.
+  context: >-
+    We also compared the cost of estimating a photon correlation precisely with the cost of deciding
+    whether it falls below one. Across 36 cases in which both measurement plans were feasible,
+    the median ratio of required observations was 12.59. The two cutoff tests used different sets
+    of cases.
+  caption: >-
+    Each square represents one two-emitter simulation. The first grid tests the original rule.
+    The second uses fresh cases chosen after we revised the rule. The counts do not establish a
+    universal error guarantee.
+  alt: Each square is one simulation. The initial rule passed 238 of 240 two-emitter cases. The
+    revised rule passed 192 of 192 new cases.
+  github: https://github.com/mjavani54/photon-blockade-cutoff
+  sources:
+  - label: Study summary
+    url: https://github.com/mjavani54/photon-blockade-cutoff/blob/main/README.md
+  - label: First test
+    url: https://github.com/mjavani54/photon-blockade-cutoff/blob/main/data/initial_validation_cutoffs.csv
+  - label: New cases
+    url: https://github.com/mjavani54/photon-blockade-cutoff/blob/main/data/followup_cutoffs.csv
+- id: spectral-complexity
+  area: nanophotonics
+  topic: Spectral complexity
+  featured: false
+  question: Can a spectrum tell us how hard it will be to learn?
+  title: Global spectral manifold complexity predicts neural-surrogate learning difficulty in nanophotonics
+  summary: >-
+    We compared seven multilayer datasets, a metasurface and a grating. When more principal components
+    were needed to capture 99% of the variation in a set of spectra, a neural network generally
+    needed more training to predict them accurately. The relationship was strong across these nine
+    datasets, but seven came from the same family of structures.
+  context: >-
+    For each dataset we measured learning difficulty from the area under a learning curve. The
+    global measure of spectral complexity tracked difficulty more closely than a local estimate
+    of dimension. A larger study across different families would test how well that comparison
+    transfers.
+  caption: >-
+    Each point represents one dataset. The horizontal axis counts principal components for 99%
+    of spectral variance. The vertical axis is one minus the area under the learning curve (AUC).
+    Higher values mean a harder prediction task.
+  alt: >-
+    Each point is a dataset. Seven multilayers, a grating and a metasurface are compared by the
+    number of principal components needed for 99% variance and one minus area under the learning
+    curve.
+  github: https://github.com/mjavani54/global-spectral-manifold-complexity
+  sources:
+  - label: Geometry and learning results
+    url: https://github.com/mjavani54/global-spectral-manifold-complexity/blob/main/results/dnn_summaries/geometry_learning_merged.csv
+  manuscript: https://github.com/mjavani54/global-spectral-manifold-complexity/blob/main/manuscript/Paper2_Optics_Express_Manuscript.docx
+- id: quantum-kernels
+  area: discovery
+  topic: Quantum machine learning
+  featured: false
+  question: Did a quantum kernel improve optical classification?
+  title: 'When Quantum Kernels Do Not Help: Independent Replication and Classical Equivalence in
+    Nanophotonic Spectral-State Decoding'
+  summary: >-
+    An early experiment suggested that a quantum method might distinguish small changes in a photonic
+    device more accurately. The apparent advantage disappeared when we generated 50,000 new spectra.
+    A classical product formula reproduced the quantum kernel’s predictions on all 6,000 test cases
+    across three tasks.
+  context: >-
+    The comparison included a four-class task and two binary tasks involving fabrication and refractive
+    index. We tested the selected method on independent spectra and compared it with classical
+    kernels. The result concerns this feature map and these tasks.
+  caption: >-
+    Balanced accuracy gives equal weight to each class. The quantum and classical product kernels
+    have the same scores, so they share one marker. Orange squares show a radial basis function
+    (RBF) baseline. Each task has 2,000 test cases.
+  alt: >-
+    Quantum angle and classical product kernels matched in all three tasks. Both scored below the
+    RBF baseline: 54.45 vs 55.80%, 74.35 vs 78.95%, and 76.60 vs 77.05%.
+  github: https://github.com/mjavani54/nanophotonic-quantum-kernel-replication
+  sources:
+  - label: Test scores
+    url: https://github.com/mjavani54/nanophotonic-quantum-kernel-replication/blob/main/results/replication_outputs/replication_50k/tables/replication_test_metrics.csv
+- id: earlier-multilayer-study
+  area: nanophotonics
+  topic: Multilayer optics · Archive
+  featured: false
+  question: How compactly can a network represent a spectrum?
+  title: Response Complexity Tracks Learning Resources in Multilayer Nanophotonic Surrogate Models
+  summary: >-
+    We asked how many numbers a neural network needs to reconstruct the spectrum of a multilayer
+    film. In this earlier optical model, the smallest tested representation that reached R² of
+    0.99 grew from five numbers for eight layers to 30 for twenty layers. The larger representations
+    also went with larger training sets.
+  context: >-
+    Layer count and complexity increased together. This comparison cannot establish an independent
+    effect of complexity. Release v1.1.0 preserves the optical model and results for this earlier
+    study, which differ from those in the newer training-data analysis.
+  caption: >-
+    Blue bars count principal components that capture 99% of the variance. Teal bars show the smallest
+    tested autoencoder bottlenecks that reach reconstruction R² of 0.99. These are different criteria
+    for compression.
+  alt: >-
+    Across 8 to 20 layers, the number of principal components explaining 99% of variance rose from
+    9 to 53. The smallest tested autoencoder bottleneck reaching R² of 0.99 rose from 5 to 30.
+  github: https://github.com/mjavani54/nanophotonic-response-manifold-learning-resources/releases/tag/v1.1.0
+  sources:
+  - label: Archived results
+    url: https://github.com/mjavani54/nanophotonic-response-manifold-learning-resources/blob/v1.1.0/results/Table1_final_complexity_resource_summary.csv
+  archive: true

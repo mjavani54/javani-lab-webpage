@@ -1,0 +1,9 @@
+<nav class="jl-areas" aria-label="Research areas">
+  {% for area in site.data.lab_portfolio.areas %}
+  <a href="{% if page.nav == 'home' %}{{ '/research/' | relative_url }}{% endif %}#{{ area.id }}">
+    <span class="jl-no" aria-hidden="true">0{{ forloop.index }}</span>
+    {{ area.name | escape }}
+    <span class="jl-dir" aria-hidden="true">{% if page.nav == 'home' %}↗{% else %}↓{% endif %}</span>
+  </a>
+  {% endfor %}
+</nav>

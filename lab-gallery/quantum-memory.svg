@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Quantum memory on IBM Marrakesh</title><desc id="desc">Out of 3,000 trials the pilot recorded 2,264 passes with a cutoff of 2,038. Confirmation recorded 2,250 passes with a cutoff of 2,062.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#102a3d" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#f3fffc" >Quantum memory on IBM Marrakesh</text>
+<path d="M149.00 107.00L355.00 107.00" stroke="#5ca6aa" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M344 99l11 8-11 8" stroke="#82d9d1" fill="none" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="120.00" cy="107.00" r="22" fill="#1e4354" stroke="#62e0cf" stroke-width="1.6"/>
+<circle cx="120.00" cy="107.00" r="9" fill="#62e0cf" stroke="none" stroke-width="0"/>
+<text x="120.00" y="163.00" text-anchor="middle" font-size="22" font-weight="500" fill="#f3fffc" >Write</text>
+<path d="M419.00 107.00L625.00 107.00" stroke="#5ca6aa" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M614 99l11 8-11 8" stroke="#82d9d1" fill="none" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="390.00" cy="107.00" r="22" fill="#1e4354" stroke="#62e0cf" stroke-width="1.6"/>
+<path d="M390.00 94.00L390.00 107.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390.00 107.00L399.00 112.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="390.00" y="163.00" text-anchor="middle" font-size="22" font-weight="500" fill="#f3fffc" >Hold · 1 μs</text>
+<circle cx="664.00" cy="107.00" r="22" fill="#1e4354" stroke="#62e0cf" stroke-width="1.6"/>
+<circle cx="664.00" cy="107.00" r="9" fill="#f6b264" stroke="none" stroke-width="0"/>
+<text x="664.00" y="163.00" text-anchor="middle" font-size="22" font-weight="500" fill="#f3fffc" >Retrieve</text>
+<text x="39.00" y="224.00" text-anchor="start" font-size="23" font-weight="600" fill="#f3fffc" >Pilot</text>
+<rect x="216.00" y="205.00" width="455.00" height="24.00" fill="#345369" rx="4" />
+<rect x="216.00" y="205.00" width="343.37" height="24.00" fill="#62e0cf" rx="4" />
+<path d="M525.10 200.00L525.10 236.00" stroke="#112f44" fill="none" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M525.10 200.00L525.10 236.00" stroke="#f6b264" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="756.00" y="225.00" text-anchor="end" font-size="24" font-weight="700" fill="#62e0cf" >2,264</text>
+<text x="525.10" y="261.00" text-anchor="middle" font-size="20" font-weight="700" fill="#f6b264" >2,038</text>
+<text x="39.00" y="313.00" text-anchor="start" font-size="23" font-weight="600" fill="#f3fffc" >Confirmation</text>
+<rect x="216.00" y="294.00" width="455.00" height="24.00" fill="#345369" rx="4" />
+<rect x="216.00" y="294.00" width="341.25" height="24.00" fill="#62e0cf" rx="4" />
+<path d="M528.74 289.00L528.74 325.00" stroke="#112f44" fill="none" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M528.74 289.00L528.74 325.00" stroke="#f6b264" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="756.00" y="314.00" text-anchor="end" font-size="24" font-weight="700" fill="#62e0cf" >2,250</text>
+<text x="528.74" y="350.00" text-anchor="middle" font-size="20" font-weight="700" fill="#f6b264" >2,062</text>
+<rect x="39.00" y="388.00" width="22.00" height="12.00" fill="#62e0cf" rx="2" />
+<text x="76.00" y="403.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Passes out of 3,000</text>
+<path d="M414.00 385.00L414.00 405.00" stroke="#f6b264" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="431.00" y="403.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Prespecified cutoff</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Learning difficulty across nine optical datasets</title><desc id="desc">Each point is a dataset. Seven multilayers, a grating and a metasurface are compared by the number of principal components needed for 99% variance and one minus area under the learning curve.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#f0f7f6" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#112f44" >Learning difficulty across nine optical datasets</text>
+<path d="M102.00 350.00L741.00 350.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="87.00" y="357.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0</text>
+<path d="M102.00 260.50L741.00 260.50" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="87.00" y="267.50" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.1</text>
+<path d="M102.00 171.00L741.00 171.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="87.00" y="178.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.2</text>
+<path d="M102.00 81.50L741.00 81.50" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="87.00" y="88.50" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.3</text>
+<path d="M102.00 350.00L102.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="102.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >0</text>
+<path d="M208.50 350.00L208.50 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="208.50" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >15</text>
+<path d="M315.00 350.00L315.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="315.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >30</text>
+<path d="M421.50 350.00L421.50 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="421.50" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >45</text>
+<path d="M528.00 350.00L528.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="528.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >60</text>
+<path d="M634.50 350.00L634.50 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="634.50" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >75</text>
+<path d="M741.00 350.00L741.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="741.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >90</text>
+<text x="421.50" y="418.00" text-anchor="middle" font-size="22" font-weight="600" fill="#112f44" >Components for 99% of spectral variance</text>
+<circle cx="165.90" cy="349.50" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="201.40" cy="347.19" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="236.90" cy="337.74" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="286.60" cy="320.24" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="343.40" cy="300.70" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="407.30" cy="281.24" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<circle cx="478.30" cy="264.03" r="7" fill="#007976" stroke="white" stroke-width="1.5"/>
+<path d="M684.20 118.00l10 18h-20z" stroke="#286590" fill="#286590" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="664.20" y="135.00" text-anchor="end" font-size="21" font-weight="700" fill="#286590" >Metasurface</text>
+<rect x="307.00" y="233.43" width="16.00" height="16.00" fill="#ac4e22" rx="1" />
+<text x="299.00" y="227.43" text-anchor="end" font-size="21" font-weight="700" fill="#ac4e22" >Grating</text>
+<text x="505.00" y="295.00" text-anchor="start" font-size="21" font-weight="700" fill="#007976" >Multilayers</text>
+<text x="115.00" y="113.00" text-anchor="start" font-size="20" font-weight="600" fill="#446276" >1 − AUC</text>
+</svg>

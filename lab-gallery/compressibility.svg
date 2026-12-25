@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">How training size changes test error</title><desc id="desc">One minus mean test R² on a logarithmic scale. The first tested training sizes to reach R² of 0.99 and 0.999 were 30,000 and 75,000.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#f0f7f6" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#112f44" >How training size changes test error</text>
+<path d="M123.00 350.00L730.00 350.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="108.00" y="357.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.0001</text>
+<path d="M123.00 262.00L730.00 262.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="108.00" y="269.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.001</text>
+<path d="M123.00 174.00L730.00 174.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="108.00" y="181.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.01</text>
+<path d="M123.00 86.00L730.00 86.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="108.00" y="93.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.1</text>
+<path d="M123.00 350.00L123.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="123.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >10k</text>
+<path d="M265.80 350.00L265.80 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="265.80" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >50k</text>
+<path d="M444.30 350.00L444.30 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="444.30" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >100k</text>
+<path d="M622.80 350.00L622.80 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="622.80" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >150k</text>
+<path d="M729.90 350.00L729.90 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="729.90" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >180k</text>
+<text x="426.50" y="418.00" text-anchor="middle" font-size="22" font-weight="600" fill="#112f44" >Training examples</text>
+<path d="M123.00 174.00L730.00 174.00" stroke="#ac4e22" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<path d="M123.00 262.00L730.00 262.00" stroke="#ac4e22" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<path d="M194.40 186.94L222.40 147.94" stroke="#007976" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="227.40" y="148.94" text-anchor="start" font-size="21" font-weight="700" fill="#007976" >30,000 examples</text>
+<text x="730.00" y="165.00" text-anchor="end" font-size="20" font-weight="700" fill="#ac4e22" >R² = 0.99</text>
+<path d="M355.05 271.08L383.05 232.08" stroke="#007976" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="388.05" y="233.08" text-anchor="start" font-size="21" font-weight="700" fill="#007976" >75,000 examples</text>
+<text x="730.00" y="253.00" text-anchor="end" font-size="20" font-weight="700" fill="#ac4e22" >R² = 0.999</text>
+<path d="M123.00 131.82 L158.70 165.66 L194.40 194.94 L265.80 241.47 L355.05 279.08 L444.30 301.92 L622.80 325.83 L729.90 335.46" stroke="#007976" fill="none" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="123.00" cy="131.82" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="158.70" cy="165.66" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="194.40" cy="194.94" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="265.80" cy="241.47" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="355.05" cy="279.08" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="444.30" cy="301.92" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="622.80" cy="325.83" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="729.90" cy="335.46" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<text x="752.00" y="51.00" text-anchor="end" font-size="21" font-weight="600" fill="#446276" >1 − R²  /  log</text>
+</svg>

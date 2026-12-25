@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Fewer logical failures per million trials</title><desc id="desc">Population estimates with paired 95% intervals. Global bursts: 0.896 and 0.865 fewer failures per million. Local bursts: −0.009 and 0.019. The assumed burst probability was 0.1%.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#102a3d" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#f3fffc" >Fewer logical failures per million trials</text>
+<path d="M257.00 107.00L257.00 353.00" stroke="#7996a2" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="257.00" y="382.00" text-anchor="middle" font-size="20" font-weight="400" fill="#bad1da" >0</text>
+<path d="M359.00 107.00L359.00 353.00" stroke="#345268" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="359.00" y="382.00" text-anchor="middle" font-size="20" font-weight="400" fill="#bad1da" >0.3</text>
+<path d="M461.00 107.00L461.00 353.00" stroke="#345268" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="461.00" y="382.00" text-anchor="middle" font-size="20" font-weight="400" fill="#bad1da" >0.6</text>
+<path d="M563.00 107.00L563.00 353.00" stroke="#345268" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="563.00" y="382.00" text-anchor="middle" font-size="20" font-weight="400" fill="#bad1da" >0.9</text>
+<path d="M665.00 107.00L665.00 353.00" stroke="#345268" fill="none" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="665.00" y="382.00" text-anchor="middle" font-size="20" font-weight="400" fill="#bad1da" >1.2</text>
+<text x="39.00" y="89.00" text-anchor="start" font-size="21" font-weight="400" fill="#bad1da" >Distance 9  /  Variable alert delays</text>
+<text x="39.00" y="142.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Global · initial</text>
+<path d="M462.52 135.00L660.52 135.00" stroke="#62e0cf" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M462.52 127.00L462.52 143.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M660.52 127.00L660.52 143.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="561.52" cy="135.00" r="7" fill="#62e0cf" stroke="none" stroke-width="0"/>
+<text x="766.00" y="142.00" text-anchor="end" font-size="22" font-weight="700" fill="#62e0cf" >0.896</text>
+<text x="39.00" y="195.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Global · repeat</text>
+<path d="M452.24 188.00L649.81 188.00" stroke="#62e0cf" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M452.24 180.00L452.24 196.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M649.81 180.00L649.81 196.00" stroke="#62e0cf" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="544.52" y="181.50" width="13.00" height="13.00" fill="#62e0cf" rx="1" />
+<text x="766.00" y="195.00" text-anchor="end" font-size="22" font-weight="700" fill="#62e0cf" >0.865</text>
+<text x="39.00" y="275.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Local · initial</text>
+<path d="M247.40 268.00L260.63 268.00" stroke="#f6b264" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M247.40 260.00L247.40 276.00" stroke="#f6b264" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M260.63 260.00L260.63 276.00" stroke="#f6b264" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="254.01" cy="268.00" r="7" fill="#f6b264" stroke="none" stroke-width="0"/>
+<text x="766.00" y="275.00" text-anchor="end" font-size="22" font-weight="700" fill="#f6b264" >−0.009</text>
+<text x="39.00" y="328.00" text-anchor="start" font-size="22" font-weight="400" fill="#f3fffc" >Local · repeat</text>
+<path d="M258.04 321.00L268.58 321.00" stroke="#f6b264" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M258.04 313.00L258.04 329.00" stroke="#f6b264" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M268.58 313.00L268.58 329.00" stroke="#f6b264" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="256.81" y="314.50" width="13.00" height="13.00" fill="#f6b264" rx="1" />
+<text x="766.00" y="328.00" text-anchor="end" font-size="22" font-weight="700" fill="#f6b264" >0.019</text>
+<path d="M39.00 228.00L758.00 228.00" stroke="#345268" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="400.00" y="420.00" text-anchor="middle" font-size="21" font-weight="500" fill="#f3fffc" >Estimate and paired 95% interval</text>
+</svg>

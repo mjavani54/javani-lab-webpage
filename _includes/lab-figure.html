@@ -1,0 +1,17 @@
+<figure class="jl-figure">
+  <a class="jl-zoom" href="{{ '/lab-gallery/' | relative_url }}{{ project.id }}.svg"
+     aria-label="Enlarge figure: {{ project.question | escape }}">
+    <img src="{{ '/lab-gallery/' | relative_url }}{{ project.id }}.svg" width="800" height="440"
+         alt="{{ project.alt | escape }}" loading="lazy" decoding="async">
+    <span class="jl-figure-bar">
+      <span>{{ project.topic | escape }}</span>
+      <span class="jl-zoom-label"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg> Enlarge</span>
+    </span>
+  </a>
+  <figcaption class="jl-figinfo">
+    <span class="jl-caption">{{ project.caption | escape }}</span>
+    <span class="jl-sources">
+      {% for source in project.sources %}<a href="{{ source.url | escape }}" target="_blank" rel="noopener noreferrer">{{ source.label | escape }}<span aria-hidden="true"> ↗</span></a>{% endfor %}
+    </span>
+  </figcaption>
+</figure>

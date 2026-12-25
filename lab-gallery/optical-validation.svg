@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Error in predicted power transmission</title><desc id="desc">Mean root mean square error in power transmission across five seeds. Corrected labels reduced error at all seven layer counts.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#f0f7f6" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#112f44" >Error in predicted power transmission</text>
+<path d="M95.00 350.00L743.00 350.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80.00" y="357.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0</text>
+<path d="M95.00 263.00L743.00 263.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80.00" y="270.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.1</text>
+<path d="M95.00 176.00L743.00 176.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80.00" y="183.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.2</text>
+<path d="M95.00 89.00L743.00 89.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="80.00" y="96.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0.3</text>
+<path d="M95.00 350.00L95.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="95.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >8</text>
+<path d="M203.00 350.00L203.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="203.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >10</text>
+<path d="M311.00 350.00L311.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="311.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >12</text>
+<path d="M419.00 350.00L419.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="419.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >14</text>
+<path d="M527.00 350.00L527.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="527.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >16</text>
+<path d="M635.00 350.00L635.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="635.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >18</text>
+<path d="M743.00 350.00L743.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="743.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >20</text>
+<text x="419.00" y="418.00" text-anchor="middle" font-size="22" font-weight="600" fill="#112f44" >Number of layers</text>
+<path d="M95.00 144.79 L203.00 122.04 L311.00 117.19 L419.00 113.93 L527.00 110.95 L635.00 110.32 L743.00 109.02" stroke="#ac4e22" fill="none" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="89.00" y="138.79" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="197.00" y="116.04" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="305.00" y="111.19" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="413.00" y="107.93" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="521.00" y="104.95" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="629.00" y="104.32" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="737.00" y="103.02" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<path d="M95.00 345.39 L203.00 342.34 L311.00 338.20 L419.00 334.26 L527.00 327.68 L635.00 322.87 L743.00 315.94" stroke="#007976" fill="none" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="95.00" cy="345.39" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="203.00" cy="342.34" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="311.00" cy="338.20" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="419.00" cy="334.26" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="527.00" cy="327.68" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="635.00" cy="322.87" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="743.00" cy="315.94" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<text x="128.00" y="213.00" text-anchor="start" font-size="23" font-weight="700" fill="#ac4e22" >Original training labels</text>
+<text x="710.00" y="302.00" text-anchor="end" font-size="23" font-weight="700" fill="#007976" >Corrected training labels</text>
+<text x="737.00" y="51.00" text-anchor="end" font-size="21" font-weight="700" fill="#446276" >RMSE</text>
+</svg>
