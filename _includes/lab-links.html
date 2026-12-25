@@ -1,4 +1,6 @@
-{% if project.authors %}<div class="jl-byline">{{ project.authors | escape }}</div>{% endif %}
+{% if project.authors and page.nav != 'home' %}
+  <div class="jl-byline">{{ project.authors | escape }}</div>
+{% endif %}
 <div class="jl-links">
   {% if project.github %}
   <a class="jl-repo" href="{{ project.github | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{% if project.archive %}GitHub archive{% else %}Code and data on GitHub{% endif %}: {{ project.title | escape }} (opens in a new tab)">
