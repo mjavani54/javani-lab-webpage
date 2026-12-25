@@ -71,3 +71,34 @@
     if (opener) opener.focus({ preventScroll: true });
   });
 })();
+
+// Filters are an enhancement: every featured study is available without JavaScript.
+(() => {
+  const tabs = document.querySelector(".jh-tabs");
+  if (!tabs) return;
+  const controls = Array.from(tabs.querySelectorAll("button[data-category]"));
+  const items = Array.from(document.querySelectorAll(".jl-card[data-area]"));
+  const count = document.querySelector("#jh-count");
+  const show = category => {
+    controls.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.category === category)));
+    items.forEach(item => { item.hidden = category !== "all" && item.dataset.area !== category; });
+    const total = items.filter(item => !item.hidden).length;
+    count.textContent = total + (total === 1 ? " featured study" : " featured studies");
+  };
+  controls.forEach(button => button.addEventListener("click", () => show(button.dataset.category)));
+  tabs.hidden = false;
+
+  // Keep the spotlight and deep links usable after a visitor filters the cards.
+  const revealStudy = hash => {
+    const target = document.getElementById(hash.slice(1))?.closest(".jl-card");
+    if (target && target.hidden) show("all");
+  };
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", () => revealStudy(a.hash)));
+  window.addEventListener("hashchange", () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest(".jl-card")?.hidden) {
+      revealStudy(location.hash);
+      target.scrollIntoView({block:"start",behavior:"instant"});
+    }
+  });
+})();

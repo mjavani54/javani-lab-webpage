@@ -3,15 +3,15 @@ layout: default
 nav: research
 permalink: "/research/"
 title: "Research | Javani Research Lab"
-description: "Figures, findings and open research code for the Javani Research Lab’s work in nanophotonics, quantum computing and scientific machine learning."
+description: "Explore Javani Research Lab studies in nanophotonics, quantum computing, scientific machine learning and cybersecurity, with figures, code and preprints."
 ---
 <link rel="stylesheet" href="{{ '/lab-gallery/gallery.css' | relative_url }}">
 <div class="jl-research">
   <section class="page-hero">
     <div class="container">
       <div class="eyebrow">Research</div>
-      <h1>Light, learning and quantum systems.</h1>
-      <p>How do we know when a model captures the physics? We compare simulations with independent calculations, test predictions on new data and run experiments on quantum processors.</p>
+      <h1>Light, learning and secure systems.</h1>
+      <p>What can we learn from a spectrum, a qubit or a digital trace? We compare optical models with independent calculations, run experiments on quantum processors and study how to interpret evidence of an intrusion.</p>
     </div>
   </section>
   <div class="container">
@@ -39,7 +39,13 @@ description: "Figures, findings and open research code for the Javani Research L
         {% endif %}
       {% endfor %}
       {% if area.id == "security" %}
-      <a href="{{ '/about/' | relative_url }}#contact" class="jl-action jl-security-link">Discuss optical security research <span aria-hidden="true">→</span></a>
+      <section class="jh-optical" id="optical-security" aria-labelledby="optical-security-title">
+        <h3 id="optical-security-title">Optical hardware and secure communication</h3>
+        <div>
+          <p>An optical phase modulator takes time to respond. We study how that response can connect successive light pulses and which measurements can distinguish competing models of a device.</p>
+          <a href="{{ '/about/' | relative_url }}#contact" class="jl-action">Discuss optical security research <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
       {% endif %}
     </section>
     {% endfor %}

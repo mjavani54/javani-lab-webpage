@@ -17,10 +17,11 @@ areas:
     Optical spectra give us a controlled way to do both.
 - id: security
   name: Security
-  title: Optical hardware and secure communication
+  title: Quantum cybersecurity and digital forensics
   intro: >-
-    An optical phase modulator takes time to respond. We study how that response can connect successive
-    light pulses and which measurements can distinguish competing models of a device.
+    When a system changes, how can we tell what happened? Ph.D. student Abias Dotson and
+    Mohammad Javani study this question through a quantum decoy simulation and a survey of the
+    tools investigators use to interpret digital evidence.
 projects:
 - id: optical-validation
   area: nanophotonics
@@ -127,6 +128,58 @@ projects:
   - label: Replication
     url: https://github.com/mjavani54/surface-code-burst-alert-reproducibility/blob/main/experiments/distance9/replication/summary.csv
   preprint: https://doi.org/10.21203/rs.3.rs-12033703/v1
+- id: quantum-honeypots
+  area: security
+  topic: Quantum cybersecurity
+  featured: true
+  question: Can a quantum decoy reveal when it’s been probed?
+  title: "Quantum Honeypots: A Quantum-Enhanced Approach to Cyber Deception and Intrusion Detection"
+  authors: Abias Dotson and Mohammad Javani
+  venue: TechRxiv · 2025
+  summary: >-
+    A honeypot is a decoy that helps defenders notice unwanted activity. We simulated a quantum
+    version in Qiskit and compared two cases: a decoy left alone and one exposed to a modeled
+    probe. We looked for changes in the measurement outcomes and in the purity of the quantum state.
+  context: >-
+    This proof of concept tests whether the two simulated scenarios leave different traces.
+    Tests on quantum hardware and comparisons with classical decoys are still needed to establish
+    how well the approach would work in practice.
+  caption: >-
+    The two branches start with the same simulated state. Measurement counts tell us how often
+    each outcome occurred. Purity measures how mixed the quantum state becomes.
+  alt: >-
+    A Qiskit simulation compares an idle decoy and a modeled probe using measurement counts
+    and quantum state purity.
+  preprint: https://doi.org/10.36227/techrxiv.175825569.96092210
+  sources:
+  - label: TechRxiv · Simulation study
+    url: https://doi.org/10.36227/techrxiv.175825569.96092210
+- id: digital-forensics
+  area: security
+  topic: Digital forensics
+  featured: true
+  question: Which forensic tool fits the evidence?
+  title: "A Comprehensive Survey of Digital Forensic Investigation Tools: Paradigms, Architectural Trade-offs, and Research Imperatives"
+  authors: Abias Dotson and Mohammad Javani
+  venue: Zenodo · 2026
+  summary: >-
+    A deleted file, a phone and a capture of live memory each call for different tools.
+    We group digital forensic tools into six families and compare what they can recover,
+    how they handle large collections of evidence and how easily another investigator
+    can check the results.
+  context: >-
+    The survey examines how proprietary algorithms can limit independent verification.
+    It also identifies gaps in the tools available for cloud services and connected devices.
+  caption: >-
+    The survey organizes tools by the evidence they examine or the task they perform.
+    Integrated platforms combine evidence from multiple sources and may use AI to assist analysis.
+  alt: >-
+    Six tool families: disk and file systems, memory and triage, mobile devices, networks,
+    specialized extraction, and integrated multisource and AI platforms.
+  preprint: https://doi.org/10.5281/zenodo.21983200
+  sources:
+  - label: Zenodo · Survey taxonomy
+    url: https://zenodo.org/records/21983200
 - id: compressibility
   area: nanophotonics
   topic: Training data

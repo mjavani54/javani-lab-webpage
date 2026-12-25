@@ -6,37 +6,58 @@ title: "Javani Research Lab | Light, Learning & Quantum Systems"
 description: "Javani Research Lab studies nanophotonics, AI for scientific discovery, quantum computing, and cybersecurity. Led by Mohammad H. Javani in Atlanta."
 ---
 <link rel="stylesheet" href="{{ '/lab-gallery/gallery.css' | relative_url }}">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <div class="eyebrow">Research at the intersection</div>
+<section class="jh-hero" aria-labelledby="hero-title">
+  <div class="container jh-cover">
+    <div class="jh-copy">
+      <div class="eyebrow">Clark Atlanta University</div>
       <h1 id="hero-title">Where light meets <em>intelligence.</em></h1>
-      <p class="hero-desc">We study how light travels through materials, how neural networks learn the physics, and what quantum processors can measure and remember.</p>
-      <div class="hero-actions"><a class="button button-primary" href="#projects">Explore our research</a><a class="button button-outline" href="{{ '/publications/' | relative_url }}">Selected publications</a></div>
+      <p>We study how light moves through materials, what neural networks learn about physics, and how quantum systems can store and protect information.</p>
+      <div class="jh-actions">
+        <a class="button button-primary" href="#projects">Explore research <span aria-hidden="true">↓</span></a>
+        <a class="jh-team" href="{{ '/people/' | relative_url }}">Meet the lab <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-    <div class="hero-art">
-      <img src="{{ '/assets/hero-visual.webp' | relative_url }}" width="1536" height="1024" alt="Conceptual artwork linking light interacting with a layered photonic material, neural network connections, and quantum circuit elements" fetchpriority="high">
-      <span class="hero-coordinate" aria-hidden="true">LIGHT / LEARNING / QUANTUM</span>
-      <div class="art-caption"><strong>Light–matter interaction</strong>From layered optics to quantum circuits</div>
+    <div class="jh-art">
+      <img src="{{ '/assets/hero-visual.webp' | relative_url }}" width="1536" height="1024"
+           alt="A beam crosses layers of optical material, then connects a neural network to a quantum circuit." fetchpriority="high">
     </div>
   </div>
 </section>
-<div class="intro-strip"><div class="container intro-inner"><span class="strip-label">Javani Research Lab</span><p><strong>Led by Mohammad H. Javani, Ph.D.</strong>Assistant Professor of Cyber-Physical Systems</p><p><strong>Based in Atlanta, Georgia</strong>Clark Atlanta University</p></div></div>
 <div class="jl-home">
+  <aside class="jh-focus" aria-labelledby="jh-highlight-title">
+    <div class="container">
+      <div class="jh-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="currentColor" stroke-width="1.55">
+          <ellipse cx="32" cy="32" rx="30" ry="12" transform="rotate(-36 32 32)"/>
+          <ellipse cx="32" cy="32" rx="30" ry="12" transform="rotate(36 32 32)"/>
+          <circle cx="32" cy="32" r="5" fill="currentColor"/><circle cx="50" cy="12.4" r="3.5" fill="#b96918" stroke="none"/>
+        </svg>
+        <span class="kicker">Student <br>research</span>
+      </div>
+      <div class="jh-highlight">
+        <h2 id="jh-highlight-title">Quantum honeypots &amp; digital forensics</h2>
+        <p>Two preprints by Ph.D. student <a href="{{ '/people/' | relative_url }}">Abias Dotson</a> and lab director <a href="{{ '/about/' | relative_url }}">Mohammad H. Javani</a>.</p>
+      </div>
+      <a class="jl-action" href="#quantum-honeypots">View both studies <span aria-hidden="true">↓</span></a>
+    </div>
+  </aside>
   <div class="container">
-    {% include lab-areas.html %}
     <section class="jl-featured" id="projects" aria-labelledby="recent-manuscripts-title">
       <div class="jl-section-head">
-        <div>
-          <div class="kicker">Open research</div>
-          <h2 class="section-title" id="recent-manuscripts-title">Featured research</h2>
-        </div>
+        <h2 class="section-title" id="recent-manuscripts-title">Featured research</h2>
         <a class="jl-action jl-index" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">→</span></a>
       </div>
+      <div class="jh-tabs" role="group" aria-label="Filter featured research by topic" hidden>
+        <button type="button" data-category="all" aria-pressed="true">All studies</button>
+        <button type="button" data-category="nanophotonics" aria-pressed="false">Photonics</button>
+        <button type="button" data-category="quantum" aria-pressed="false">Quantum systems</button>
+        <button type="button" data-category="security" aria-pressed="false">Cybersecurity</button>
+      </div>
+      <span id="jh-count" class="sr-only" role="status"></span>
       <div class="jl-cards">
         {% for project in site.data.lab_portfolio.projects %}
           {% if project.featured %}
-          <article class="jl-card" id="{{ project.id }}" aria-labelledby="{{ project.id }}-question">
+          <article class="jl-card" data-area="{{ project.area | escape }}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-question">
             {% include lab-figure.html %}
             <div class="jl-card-copy">
               <h3 id="{{ project.id }}-question">{{ project.question | escape }}</h3>
@@ -50,7 +71,7 @@ description: "Javani Research Lab studies nanophotonics, AI for scientific disco
     </section>
     <section class="jl-others" id="more-projects" aria-labelledby="jl-more-title">
       <div class="jl-section-head">
-        <div><div class="kicker">Further studies</div><h2 class="section-title" id="jl-more-title">More research</h2></div>
+        <div><h2 class="section-title" id="jl-more-title">More studies</h2></div>
         <button type="button" class="jl-action jl-expand-all" hidden>Expand all</button>
       </div>
       {% for project in site.data.lab_portfolio.projects %}
