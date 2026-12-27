@@ -30,5 +30,34 @@
       <div class="footer-bottom"><span>© 2026 Javani Research Lab</span><span>Atlanta, Georgia · Led by Mohammad H. Javani</span></div>
     </div>
   </footer>
+<!-- Javani network totals: start -->
+<div style="background:#071420;color:#bed0d8;padding:0 1rem 1.4rem;text-align:center;font-size:.82rem;line-height:1.55">
+  We count monthly page views by network provider using
+  <a style="color:#87e7dc;text-decoration:underline" href="https://www.cloudflare.com/privacypolicy/" rel="noreferrer">Cloudflare</a>.
+  Our totals contain no visitor IP addresses or identifiers.
+</div>
+<script>
+(() => {
+  if (location.protocol !== 'https:' || !['javani.org','www.javani.org'].includes(location.hostname)) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.top !== window.self) return;
+  const page = new Map([['/', 'home'], ['/research/', 'research'], ['/publications/', 'publications'],
+                        ['/people/', 'people'], ['/about/', 'about']])
+    .get(location.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/'));
+  if (!page || typeof fetch !== 'function') return;
+  const count = () => {
+    if (document.visibilityState !== 'visible' || document.prerendering) return;
+    document.removeEventListener('visibilitychange', count);
+    document.removeEventListener('prerenderingchange', count);
+    fetch('https://javani-views.moja1354.workers.dev/view/' + page, {
+      method: 'POST', credentials: 'omit', mode: 'cors', keepalive: true,
+      cache: 'no-store', referrerPolicy: 'no-referrer', redirect: 'error'
+    }).catch(() => {});
+  };
+  document.addEventListener('visibilitychange', count);
+  document.addEventListener('prerenderingchange', count);
+  count();
+})();
+</script>
+<!-- Javani network totals: end -->
 </body>
 </html>
