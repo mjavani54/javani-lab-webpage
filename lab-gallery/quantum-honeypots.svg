@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial,Helvetica,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum honeypot simulation</title>
+  <desc id="desc">The same simulated decoy is studied under idle and modeled probing conditions. The comparison uses measurement counts and state purity.</desc>
+  <defs>
+    <radialGradient id="state" cx=".32" cy=".26" r=".84">
+      <stop stop-color="#edfffd"/><stop offset="1" stop-color="#92d7cc"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#456476"/></marker>
+  </defs>
+  <path fill="#f0f7f6" d="M0 0h800v440H0z"/>
+  <text x="39" y="52" fill="#112f44" font-size="26" font-weight="700">Quantum honeypot simulation</text>
+  <text x="761" y="51" text-anchor="end" font-size="19" font-weight="700" fill="#007976" letter-spacing="2.4">QISKIT</text>
+  <path d="M39 76H761" fill="none" stroke="#bfd7d8" stroke-width="1.5"/>
+  <g font-size="17" font-weight="700" letter-spacing="1.3" fill="#476372" text-anchor="middle">
+    <text x="116" y="118">DECOY</text>
+    <text x="382" y="118">TWO SCENARIOS</text>
+    <text x="654" y="118">COMPARE</text>
+  </g>
+  <g fill="none" stroke="#456476" stroke-width="3" marker-end="url(#arrow)" stroke-linejoin="round">
+    <path d="M204 261H225Q237 261 237 249V205Q237 193 249 193H270"/>
+    <path d="M204 261H225Q237 261 237 273V324Q237 336 249 336H270"/>
+    <path d="M487 193H507Q519 193 519 205V249Q519 261 531 261H546"/>
+    <path d="M487 336H507Q519 336 519 324V273Q519 261 531 261H546"/>
+  </g>
+  <g transform="translate(114 251)" stroke="#007976" stroke-width="2.5" stroke-linecap="round">
+    <circle r="68" fill="url(#state)"/>
+    <path d="M-68 0a68 19 0 0 1 136 0" stroke-dasharray="5 6" fill="none"/>
+    <path d="M-68 0a68 19 0 0 0 136 0M0-82V82M-83 0H83" fill="none"/>
+    <ellipse rx="28" ry="68" fill="none" opacity=".5" transform="rotate(38)"/>
+    <path d="M0 0 42-53" stroke-width="4" stroke="#123c50"/>
+    <circle r="5.5" fill="#123c50" stroke="none"/>
+    <circle cx="42" cy="-53" r="9" fill="#ce7025" stroke="white" stroke-width="3"/>
+  </g>
+  <g text-anchor="middle" fill="#173649">
+    <text x="114" y="360" font-size="22" font-weight="700">Initial state</text>
+    <rect x="280" y="151" width="204" height="84" rx="10" fill="#d1eee8" stroke="#007976" stroke-width="2"/>
+    <rect x="280" y="294" width="204" height="84" rx="10" fill="#fcead8" stroke="#ae5329" stroke-width="2"/>
+    <text x="382" y="202" font-size="25" font-weight="700" fill="#006864">Idle</text>
+    <text x="382" y="344" font-size="23" font-weight="700" fill="#914121">Modeled probe</text>
+    <rect x="556" y="151" width="206" height="227" rx="10" fill="#103549"/>
+    <path d="M578 264H740" stroke="#608090" stroke-width="1.5"/>
+    <g font-size="23" fill="white">
+      <text x="659" y="201">Measurement</text>
+      <text x="659" y="230">counts</text>
+      <text x="659" y="314">State</text>
+      <text x="659" y="342">purity</text>
+    </g>
+  </g>
+</svg>

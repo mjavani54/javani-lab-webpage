@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial,Helvetica,sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Six families of digital forensic tools</title>
+  <desc id="desc">Disk and file systems, memory and triage, mobile devices, network analysis, specialized extraction, and integrated multisource and artificial intelligence platforms.</desc>
+  <path d="M0 0h800v440H0z" fill="#102e42"/>
+  <text x="39" y="52" fill="#fbffff" font-size="26" font-weight="700">Six families of digital forensic tools</text>
+  <text x="761" y="51" text-anchor="end" font-size="19" font-weight="700" fill="#84dfd4" letter-spacing="2.4">SURVEY</text>
+  <path d="M39 76H761M39 249H761M279 94V416M521 94V416" fill="none" stroke="#3e5d6f" stroke-width="1.5"/>
+  <g fill="none" stroke="#7de3d6" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(158 139)">
+      <rect x="-28" y="-32" width="56" height="66" rx="6"/>
+      <circle cy="-5" r="18"/><circle cy="-5" r="4"/>
+      <path d="M-17 25 5 2l-9 19z" stroke="#ffc580" fill="#102e42"/>
+      <path d="M11 25H18"/>
+    </g>
+    <g transform="translate(400 138)">
+      <path d="M-43-20H43V4a5 5 0 0 0 0 10v7H7v-5h-6v5h-44v-7a5 5 0 0 0 0-10Z"/>
+      <path d="M-32-10h12V5h-12zM-15-10h12V5h-12zM3-10h12V5H3zM20-10h12V5H20z" stroke-width="2.5"/>
+      <path d="M-35 16v5m8-5v5m8-5v5m8-5v5m26-5v5m8-5v5m8-5v5" stroke="#ffc580"/>
+    </g>
+    <g transform="translate(642 139)">
+      <rect x="-21" y="-34" width="42" height="68" rx="7"/>
+      <path d="M-7-27H7M-5 26H5" stroke="#ffc580"/>
+      <path d="M-10 3h20M-10-6H1M-10 12H6" stroke-width="2.6"/>
+    </g>
+    <g transform="translate(158 302)">
+      <path d="M-23-16-6-5M22-16 6-5M-22 17-6 5M22 17 6 5"/>
+      <circle cx="-29" cy="-20" r="7"/><circle cx="29" cy="-20" r="7"/>
+      <circle cx="-29" cy="21" r="7"/><circle cx="29" cy="21" r="7"/>
+      <circle r="10" stroke="#ffc580" fill="#102e42"/>
+    </g>
+    <g transform="translate(400 302)">
+      <path d="M-27-31H3L17-17V-6M-27-31v61H1M3-31v15h14M-17-7h10M-17 3h6"/>
+      <circle cx="11" cy="11" r="14" stroke="#ffc580"/><path d="M21 21l12 12" stroke="#ffc580" stroke-width="4"/>
+    </g>
+    <g transform="translate(642 302)">
+      <path d="m0-31 40 18L0 5l-40-18ZM-39 1 0 19 39 1M-39 15 0 33l39-18"/>
+      <path d="M-14-13h28M0-20v14" stroke="#ffc580"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-size="23" fill="#f8ffff">
+    <text x="158" y="200">Disk and</text><text x="158" y="227">file systems</text>
+    <text x="400" y="200">Memory</text><text x="400" y="227">and triage</text>
+    <text x="642" y="200">Mobile</text><text x="642" y="227">devices</text>
+    <text x="158" y="369">Network</text><text x="158" y="396">analysis</text>
+    <text x="400" y="369">Specialized</text><text x="400" y="396">extraction</text>
+    <text x="642" y="369">Multisource and</text><text x="642" y="396">AI platforms</text>
+  </g>
+</svg>

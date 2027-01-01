@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Energy error as the Li–H bond stretches</title><desc id="desc">Absolute energy error in millihartree. With singles zeroed, error rises from 0.408 to 4.635 mHa. The original calculation stays close to zero across all seven geometries.</desc>
+<rect x="0.00" y="0.00" width="800.00" height="440.00" fill="#f0f7f6" rx="0" />
+<text x="39.00" y="51.00" text-anchor="start" font-size="25" font-weight="700" fill="#112f44" >Energy error as the Li–H bond stretches</text>
+<path d="M90.00 350.00L738.00 350.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="357.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >0</text>
+<path d="M90.00 298.00L738.00 298.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="305.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >1</text>
+<path d="M90.00 246.00L738.00 246.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="253.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >2</text>
+<path d="M90.00 194.00L738.00 194.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="201.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >3</text>
+<path d="M90.00 142.00L738.00 142.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="149.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >4</text>
+<path d="M90.00 90.00L738.00 90.00" stroke="#ccdeda" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75.00" y="97.00" text-anchor="end" font-size="21" font-weight="400" fill="#446276" >5</text>
+<path d="M90.00 350.00L90.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="90.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >1.4</text>
+<path d="M252.00 350.00L252.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="252.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >1.8</text>
+<path d="M414.00 350.00L414.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="414.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >2.2</text>
+<path d="M576.00 350.00L576.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="576.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >2.6</text>
+<path d="M738.00 350.00L738.00 356.00" stroke="#446276" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="738.00" y="382.00" text-anchor="middle" font-size="21" font-weight="400" fill="#446276" >3.0</text>
+<text x="414.00" y="418.00" text-anchor="middle" font-size="22" font-weight="600" fill="#112f44" >Li–H distance (Å)</text>
+<path d="M90.00 328.78 L168.98 325.94 L252.00 320.12 L373.50 303.47 L535.50 254.21 L636.75 196.61 L738.00 108.98" stroke="#ac4e22" fill="none" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="84.00" y="322.78" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="162.98" y="319.94" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="246.00" y="314.12" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="367.50" y="297.47" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="529.50" y="248.21" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="630.75" y="190.61" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<rect x="732.00" y="102.98" width="12.00" height="12.00" fill="#ac4e22" rx="1.2" />
+<path d="M90.00 350.00 L168.98 350.00 L252.00 350.00 L373.50 350.00 L535.50 350.00 L636.75 350.00 L738.00 350.00" stroke="#007976" fill="none" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90.00" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="168.98" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="252.00" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="373.50" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="535.50" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="636.75" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<circle cx="738.00" cy="350.00" r="6.7" fill="white" stroke="#007976" stroke-width="4"/>
+<text x="739.00" y="51.00" text-anchor="end" font-size="21" font-weight="700" fill="#446276" >mHa</text>
+<text x="589.00" y="175.00" text-anchor="end" font-size="23" font-weight="700" fill="#ac4e22" >Singles zeroed</text>
+<text x="704.00" y="333.00" text-anchor="end" font-size="22" font-weight="700" fill="#007976" >All 47 factors</text>
+<path d="M177.00 166.00L274.00 166.00" stroke="#6fa6a9" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="175.00" cy="166.00" r="34" fill="#cbebe5" stroke="#007976" stroke-width="2"/>
+<text x="175.00" y="174.00" text-anchor="middle" font-size="24" font-weight="700" fill="#007976" >Li</text>
+<circle cx="274.00" cy="166.00" r="21" fill="#fff" stroke="#286590" stroke-width="2"/>
+<text x="274.00" y="173.00" text-anchor="middle" font-size="20" font-weight="700" fill="#286590" >H</text>
+</svg>
