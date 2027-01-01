@@ -8,8 +8,8 @@ areas:
 - id: quantum
   name: Quantum systems
   title: Quantum computation and measurement
-  intro: We test what a quantum device remembers, which electron motions a calculation needs, and
-    when additional measurements change a decision.
+  intro: We study how a carbon cage changes an atom’s energy levels and its response to light.
+    We also test quantum memories, molecular models and strategies for correcting errors.
 - id: discovery
   name: Scientific AI
   title: Quantum and classical learning
@@ -23,6 +23,87 @@ areas:
     Mohammad Javani study this question through a quantum decoy simulation and a survey of the
     tools investigators use to interpret digital evidence.
 projects:
+- id: xe-c60-photoionization
+  area: quantum
+  topic: Relativistic photoionization
+  featured: true
+  question: Why does xenon absorb so much more light inside a carbon cage?
+  title: Relativistic photoionization of Xe and Xe⁺, free and inside C₆₀, with quantum algorithms
+  summary: >-
+    When light sets the electrons of a C₆₀ cage oscillating together, they amplify the electric
+    field at the xenon atom inside. At a photon energy of 18.5 eV, our model predicts a 5p
+    photoionization cross section about 33 times that of free xenon.
+  context: >-
+    We compared neutral and singly ionized xenon using a relativistic model. Near 100 eV, the
+    outgoing electron wave interferes with its reflection from the cage, producing oscillations
+    in the 4d spectrum. We calculated the cage response classically and tested the electron
+    dynamics on six simulated qubits. For neutral Xe inside C₆₀, the median 5p error was 0.50%
+    without shot noise, relative to the same model’s reference calculation.
+  caption: >-
+    Neutral xenon, with and without C₆₀. Lines show the relativistic calculation and circles
+    sample the simulated quantum result. The height of the peak depends on the assumed damping
+    and spectral width.
+  alt: >-
+    At 18.5 eV, the calculated xenon 5p cross section is about 1,350 megabarns inside C₆₀
+    and 41.5 megabarns for free xenon. The simulated points follow the two curves.
+  github: https://github.com/mjavani54/xe-c60-photoionization
+  sources:
+  - label: Cross sections (CSV)
+    url: https://github.com/mjavani54/xe-c60-photoionization/blob/main/study/results/cross_sections.csv
+  - label: Reproduce the study
+    url: https://github.com/mjavani54/xe-c60-photoionization/blob/main/study/README.md
+- id: hydrogen-c60-levels
+  area: quantum
+  topic: Atomic energy levels
+  featured: true
+  question: Which energy level belongs to the hydrogen atom inside C₆₀?
+  title: Energy levels of H and H@C₆₀ with variational quantum algorithms
+  summary: >-
+    The two lowest s states sit mainly in the carbon shell. The state that resembles hydrogen’s
+    1s orbital comes third, at −13.236 eV, with 97.5% of its electron density inside the cavity.
+    Raising the energies of the occupied cage states lets the algorithm find the hydrogen state directly.
+  context: >-
+    We simulated a variational quantum eigensolver for the lowest level and used variational
+    quantum deflation to find excited states. On four and five qubits, all 48 energies agreed
+    with exact diagonalization of the same matrices to within 9 × 10⁻¹⁵ hartree without noise.
+    We tested basis errors and measurement noise separately.
+  caption: >-
+    The four lowest s levels in the H@C₆₀ model before blocking occupied cage states.
+    Each bar gives the fraction of the electron density inside the inner surface of the shell.
+  alt: >-
+    The first four s states have 3.8%, 20.5%, 97.5% and 33.6% of their density in the
+    cavity. The third is the hydrogen 1s-like state.
+  github: https://github.com/mjavani54/quantum_photoionization
+  sources:
+  - label: VQE and VQD code
+    url: https://github.com/mjavani54/quantum_photoionization/blob/main/python/quantum_photoionization/vqe.py
+- id: hydrogen-c60-photoionization
+  area: quantum
+  topic: Hydrogen photoionization
+  featured: true
+  question: When does a carbon cage make hydrogen easier to ionize?
+  title: Photoionization of H and H@C₆₀ with quantum algorithms
+  summary: >-
+    A carbon cage can strengthen or weaken the light field at its center. In our calculations,
+    the cage increased hydrogen’s 1s photoionization cross section roughly ninefold in the
+    13.7–30 eV band. Between 30 and 50 eV, it suppressed ionization instead.
+  context: >-
+    We combined a classical calculation of the cage field with simulated quantum evolution of
+    the electron. The median ratio of caged to free hydrogen was 9.6 in the first energy band
+    and 0.73 in the second. The classical reference gave 9.0 and 0.77. A key source of error
+    was how we converted the discrete energy levels of a finite box into a continuous spectrum.
+  caption: >-
+    Median ratio of the H 1s cross section inside C₆₀ to that of free H in three photon
+    energy bands. Values above 1 mean enhancement and values below 1 mean suppression.
+  alt: >-
+    For 13.7–30, 30–50 and 50–80 eV, the classical ratios are 9.0, 0.77 and 0.84.
+    Simulated quantum evolution with the cage field gives 9.6, 0.73 and 0.75.
+  github: https://github.com/mjavani54/quantum_photoionization
+  sources:
+  - label: Cage field calculation
+    url: https://github.com/mjavani54/quantum_photoionization/blob/main/python/quantum_photoionization/cage_field.py
+  - label: Tutorial notebook
+    url: https://github.com/mjavani54/quantum_photoionization/blob/main/notebooks/tutorial.ipynb
 - id: optical-validation
   area: nanophotonics
   topic: Optical modeling

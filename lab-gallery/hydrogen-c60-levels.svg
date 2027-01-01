@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Where is the electron in H@C₆₀?</title>
+<desc id="desc">Energy and percent density inside the cavity for the four lowest s states in the unblocked model. The third s level at −13.236 eV has 97.5% of its density inside the cage.</desc>
+<rect x="0" y="0" width="800" height="440" rx="0" fill="#f0f7f6"/>
+<text x="37" y="50" font-size="28" font-weight="700" fill="#112f44" text-anchor="start">Where is the electron in H@C₆₀?</text>
+<text x="39" y="104" font-size="21" font-weight="600" fill="#446276" text-anchor="start">State</text>
+<text x="293" y="104" font-size="21" font-weight="600" fill="#446276" text-anchor="end">Energy (eV)</text>
+<text x="342" y="104" font-size="21" font-weight="600" fill="#446276" text-anchor="start">Density inside the cavity</text>
+<path d="M36.00 122.00 L760.00 122.00" fill="none" stroke="#cbdedb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39" y="169" font-size="23" font-weight="700" fill="#112f44" text-anchor="start">1st s</text>
+<text x="293" y="169" font-size="23" font-weight="400" fill="#112f44" text-anchor="end">−41.238</text>
+<rect x="342" y="150" width="323" height="22" rx="3" fill="#cadddf"/>
+<rect x="342" y="150" width="12.274" height="22" rx="3" fill="#648699"/>
+<text x="758" y="169" font-size="23" font-weight="700" fill="#112f44" text-anchor="end">3.8%</text>
+<text x="39" y="234" font-size="23" font-weight="700" fill="#112f44" text-anchor="start">2nd s</text>
+<text x="293" y="234" font-size="23" font-weight="400" fill="#112f44" text-anchor="end">−20.950</text>
+<rect x="342" y="215" width="323" height="22" rx="3" fill="#cadddf"/>
+<rect x="342" y="215" width="66.215" height="22" rx="3" fill="#648699"/>
+<text x="758" y="234" font-size="23" font-weight="700" fill="#112f44" text-anchor="end">20.5%</text>
+<rect x="24" y="261" width="752" height="60" rx="5" fill="#d8efeb"/>
+<text x="39" y="299" font-size="23" font-weight="700" fill="#007976" text-anchor="start">3rd s</text>
+<text x="293" y="299" font-size="23" font-weight="700" fill="#112f44" text-anchor="end">−13.236</text>
+<rect x="342" y="280" width="323" height="22" rx="3" fill="#cadddf"/>
+<rect x="342" y="280" width="314.925" height="22" rx="3" fill="#007976"/>
+<text x="758" y="299" font-size="23" font-weight="700" fill="#007976" text-anchor="end">97.5%</text>
+<text x="39" y="364" font-size="23" font-weight="700" fill="#112f44" text-anchor="start">4th s</text>
+<text x="293" y="364" font-size="23" font-weight="400" fill="#112f44" text-anchor="end">−4.406</text>
+<rect x="342" y="345" width="323" height="22" rx="3" fill="#cadddf"/>
+<rect x="342" y="345" width="108.528" height="22" rx="3" fill="#648699"/>
+<text x="758" y="364" font-size="23" font-weight="700" fill="#112f44" text-anchor="end">33.6%</text>
+<path d="M36.00 389.00 L760.00 389.00" fill="none" stroke="#cbdedb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="49.00" cy="414.00" r="6.4" stroke="#007976" stroke-width="0" fill="#007976"/>
+<text x="68" y="421" font-size="21" font-weight="600" fill="#007976" text-anchor="start">Hydrogen 1s-like state</text>
+<text x="758" y="421" font-size="20" font-weight="400" fill="#446276" text-anchor="end">Before Pauli blocking</text>
+</svg>

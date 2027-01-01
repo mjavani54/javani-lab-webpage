@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Hydrogen 1s photoionization</title>
+<desc id="desc">Median caged-to-free ratios. From 13.7–30 eV the classical and quantum results are 9.0 and 9.6, then 0.77 and 0.73 at 30–50 eV, then 0.84 and 0.75 at 50–80 eV.</desc>
+<rect x="0" y="0" width="800" height="440" rx="0" fill="#f0f7f6"/>
+<text x="37" y="50" font-size="28" font-weight="700" fill="#112f44" text-anchor="start">Hydrogen 1s photoionization</text>
+<text x="760" y="49" font-size="22" font-weight="600" fill="#446276" text-anchor="end">Caged / free</text>
+<circle cx="48.00" cy="90.00" r="7" stroke="#007976" stroke-width="0" fill="#007976"/>
+<text x="66" y="97" font-size="21" font-weight="600" fill="#112f44" text-anchor="start">Classical</text>
+<path d="M219.00 90.00 L226.00 83.00 L233.00 90.00 L226.00 97.00 L219.00 90.00" fill="#ad4d1e" stroke="#ad4d1e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="244" y="97" font-size="21" font-weight="600" fill="#112f44" text-anchor="start">Simulated quantum + cage field</text>
+<path d="M36.00 126.00 L763.00 126.00" fill="none" stroke="#cbdedb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36.00 207.00 L763.00 207.00" fill="none" stroke="#cbdedb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36.00 288.00 L763.00 288.00" fill="none" stroke="#cbdedb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36.00 369.00 L763.00 369.00" fill="none" stroke="#cbdedb" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.00 126.00 L213.00 369.00" fill="none" stroke="#cbdedb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="213" y="402" font-size="21" font-weight="400" fill="#446276" text-anchor="middle">0.5×</text>
+<path d="M334.01 126.00 L334.01 369.00" fill="none" stroke="#112f44" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="334.011" y="402" font-size="21" font-weight="600" fill="#112f44" text-anchor="middle">1×</text>
+<path d="M455.02 126.00 L455.02 369.00" fill="none" stroke="#cbdedb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="455.022" y="402" font-size="21" font-weight="400" fill="#446276" text-anchor="middle">2×</text>
+<path d="M614.99 126.00 L614.99 369.00" fill="none" stroke="#cbdedb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="614.989" y="402" font-size="21" font-weight="400" fill="#446276" text-anchor="middle">5×</text>
+<path d="M736.00 126.00 L736.00 369.00" fill="none" stroke="#cbdedb" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="736" y="402" font-size="21" font-weight="400" fill="#446276" text-anchor="middle">10×</text>
+<text x="39" y="174" font-size="21" font-weight="600" fill="#112f44" text-anchor="start">13.7–30 eV</text>
+<circle cx="717.61" cy="150.00" r="7.6" stroke="#007976" stroke-width="0" fill="#007976"/>
+<text x="685" y="157" font-size="22" font-weight="700" fill="#007976" text-anchor="end">9.0</text>
+<path d="M721.37 182.00 L728.87 174.50 L736.37 182.00 L728.87 189.50 L721.37 182.00" fill="#ad4d1e" stroke="#ad4d1e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="685" y="189" font-size="22" font-weight="700" fill="#ad4d1e" text-anchor="end">9.6</text>
+<text x="39" y="255" font-size="21" font-weight="600" fill="#112f44" text-anchor="start">30–50 eV</text>
+<circle cx="288.38" cy="231.00" r="7.6" stroke="#007976" stroke-width="0" fill="#007976"/>
+<text x="355" y="238" font-size="22" font-weight="700" fill="#007976" text-anchor="start">0.77</text>
+<path d="M271.57 263.00 L279.07 255.50 L286.57 263.00 L279.07 270.50 L271.57 263.00" fill="#ad4d1e" stroke="#ad4d1e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="355" y="270" font-size="22" font-weight="700" fill="#ad4d1e" text-anchor="start">0.73</text>
+<text x="39" y="336" font-size="21" font-weight="600" fill="#112f44" text-anchor="start">50–80 eV</text>
+<circle cx="303.57" cy="312.00" r="7.6" stroke="#007976" stroke-width="0" fill="#007976"/>
+<text x="355" y="319" font-size="22" font-weight="700" fill="#007976" text-anchor="start">0.84</text>
+<path d="M276.29 344.00 L283.79 336.50 L291.29 344.00 L283.79 351.50 L276.29 344.00" fill="#ad4d1e" stroke="#ad4d1e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="355" y="351" font-size="22" font-weight="700" fill="#ad4d1e" text-anchor="start">0.75</text>
+<text x="39" y="402" font-size="19" font-weight="400" fill="#446276" text-anchor="start">Log scale</text>
+</svg>
